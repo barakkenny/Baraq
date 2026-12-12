@@ -1,12 +1,15 @@
 import './App.css'
-import Home from './pages/Home'
+import Home from './pages/Home';
+import About from './pages/About';
 
 function App() {
-
-
   return ( 
-      <section className="w-full h-screen px-20 py-5 bg-[#F8F7F3]">
-        <Home />
+      <section className="w-full bg-[#F8F7F3] pb-8">
+        <section id="home">
+          <Home /> 
+          <About />
+        </section>
+        
       </section>
   )
 }
